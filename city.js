@@ -345,10 +345,10 @@
       const far = chosen ? (chosen.s < 1 ? .36 : .46) : zoom, slow = calm() ? 1 : .11;
       goal.set(chosen ? chosen.x : pan, chosen ? 2 : 0, chosen ? chosen.z : panz - 3);
       aim.lerp(goal, slow); near += (far - near) * slow; spin += (want - spin) * (calm() ? 1 : .2);
-      const d = (wide ? Math.max(186, 338 / (w / h)) : 190) * near, e = .6;
+      const d = (wide ? Math.max(208, 338 / (w / h)) : 190) * near, e = .6;
       cam.position.set(aim.x + Math.sin(spin) * Math.cos(e) * d, aim.y + Math.sin(e) * d, aim.z + Math.cos(spin) * Math.cos(e) * d);
       cam.lookAt(aim);
-      if (wide) cam.setViewOffset(w, h, chosen ? w * .09 : 0, -h * (chosen ? .02 : .055), w, h); else cam.clearViewOffset();
+      if (wide) cam.setViewOffset(w, h, chosen ? w * .09 : 0, -h * (chosen ? .02 : .09), w, h); else cam.clearViewOffset();
       cam.updateMatrixWorld();
       gl.render(scene, cam);
       label(); clear();

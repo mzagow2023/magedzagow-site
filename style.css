@@ -166,6 +166,7 @@ dialog{border:0;padding:0;width:min(1240px,96vw);max-width:none;max-height:96vh;
 @media(max-width:640px){#access span{display:none}}
 @media(max-width:640px){[data-text] #ptabs,[data-text=xl] .tiles,[data-text=xl] #grid{grid-template-columns:minmax(0,1fr)}[data-text=l] #grid,[data-text=l] .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}[data-text=xl] #grid .big{grid-column:auto}[data-text=xl] #pair{grid-template-columns:minmax(0,1fr)}[data-text=xl] #teaching dl div{grid-template-columns:minmax(0,1fr);gap:2px}[data-text=xl] #pillars li{min-height:0}[data-text=xl] #card{width:auto}[data-text] #access span{display:none}}
 @media(forced-colors:active){#plots div,#grants i,.bars i,.track i,#pnav i,#pillars svg{forced-color-adjust:none}[aria-pressed=true],[aria-expanded=true]{outline:3px solid Highlight}}
+@media(min-width:900px){#role{background:var(--red);justify-self:start}}
 
 @media(min-width:900px){#year{width:calc(100% - 200px)}}
 @media(max-width:899px){footer.band{padding-bottom:88px}}
