@@ -5,12 +5,12 @@
 
   // title, place, sector, images (numbers in img/), wide tile, note
   const WORK = [
-    ['Commercial centre', 'Muscat, Oman', 'Commercial', [12], 1],
+    ['House of Art and Culture', 'Beirut, Lebanon', 'Culture', [95], 1, 'Competition entry'],
     ['King Khalid Teaching Hospital', 'Abha, Saudi Arabia', 'Healthcare', [68], 1],
     ['Library', 'Jeddah, Saudi Arabia', 'Culture', [100, 101]],
     ['Taif University', 'Taif, Saudi Arabia', 'Education', [83, 84, 86]],
     ['King Khalid University administration', 'Abha, Saudi Arabia', 'Offices', [25]],
-    ['House of Art and Culture', 'Beirut, Lebanon', 'Culture', [95], 1, 'Competition entry'],
+    ['Commercial centre', 'Muscat, Oman', 'Commercial', [12], 1],
     ['Najran Airport', 'Najran, Saudi Arabia', 'Transport', [105]],
     ['King Faisal Teaching Hospital', 'Riyadh, Saudi Arabia', 'Healthcare', [67, 65]],
     ['Commercial centre', 'Jeddah, Saudi Arabia', 'Commercial', [5]],
