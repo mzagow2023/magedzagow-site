@@ -13,11 +13,10 @@
   apply();
   addEventListener('DOMContentLoaded', () => {
     apply();
-    const panel = document.querySelector('#panel'), list = document.querySelector('#citytext details');
+    const panel = document.querySelector('#panel');
     panel.addEventListener('click', e => {
       const b = e.target.closest('[data-set]');
       if (b) { now[b.dataset.set] = saved[b.dataset.set] = b.dataset.v; apply(); try { localStorage.setItem('display', JSON.stringify(saved)); } catch (x) {} }
-      if (e.target.closest('#tolist')) { e.preventDefault(); list.open = true; panel.hidePopover(); list.scrollIntoView(); list.firstElementChild.focus({ preventScroll: true }); }
     });
   });
 }

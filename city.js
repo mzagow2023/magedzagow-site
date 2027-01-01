@@ -164,9 +164,6 @@
   range.addEventListener('input', () => { if (timer) stop(); setYear(+range.value); });
   setYear(2027);
 
-  // the same chapters in words, for anyone who would rather read
-  $('#citylist').innerHTML = Object.entries(KINDS).map(([k, n]) => `<h3>${n}</h3><ul>${TIME.filter(m => m.k === k).map(m => `<li><b>${m.t}</b><small>${m.u ? m.p : `${m.p}, ${m.y}`}</small>${m.d}</li>`).join('')}</ul>`).join('');
-
   // Label buttons exist even without 3D, so the chapters stay reachable
   for (const m of MARKS) {
     const b = m.el = document.createElement('button');
