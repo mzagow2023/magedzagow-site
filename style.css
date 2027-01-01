@@ -23,7 +23,7 @@ nav{display:flex;gap:24px;white-space:nowrap}nav a{flex:none;text-decoration:non
 
 #hero{position:relative;background:var(--red);color:#fff;height:calc(100svh - var(--bar));min-height:620px;max-height:980px;overflow:clip}
 #title{position:absolute;z-index:2;left:max(2.5vw,16px);top:clamp(12px,2.4vh,28px);width:max-content;max-width:95vw;pointer-events:none}#title h1{font-size:clamp(2.125rem,3.3vw,3rem)}
-#title p{margin-top:8px;font-size:1.0625rem;max-width:none}
+#title p{background:var(--red);margin-top:8px;font-size:1.0625rem;max-width:none;text-wrap:pretty}
 #kinds{display:flex;gap:8px;margin-top:14px;pointer-events:auto}#kinds button{flex:none;background:var(--red);color:#fff;border:1.5px solid #fff;padding:0 13px;font-size:0.9375rem;min-height:40px}#kinds [aria-pressed=true]{background:#fff;color:var(--ink)}
 #zoom{position:absolute;right:max(2.5vw,16px);bottom:184px;display:grid;gap:6px}#zoom[hidden]{display:none}#zoom button{width:44px;background:#fff;color:var(--ink);border:0;font-size:1.5rem;line-height:1}
 .steps{display:flex;gap:8px;margin-top:8px}.steps button{flex:1;background:#fff;border:1.5px solid var(--ink)}
