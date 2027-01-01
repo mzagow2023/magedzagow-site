@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maged Zagow, architect, educator and urban researcher</title>
+<link rel="canonical" href="https://magedzagow.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maged Zagow">
+<meta property="og:description" content="Maged Zagow: architect, educator and urban researcher. Projects, the Galala digital architecture programme, research and career.">
+<meta property="og:url" content="https://magedzagow.com/">
+<meta property="og:image" content="https://magedzagow.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Maged Zagow: architect, educator and urban researcher. Projects, the Galala digital architecture programme, research and career.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<script src="display.js"></script>
+</head>
+<body>
+<a class="skip" href="#about">Skip the 3D city</a>
+
+<header>
+  <a class="name" href="#top">Maged Zagow</a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#work">Projects</a><a href="#teaching">Teaching</a><a href="#programme">Programme</a><a href="#research">Research</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="access" type="button" popovertarget="panel" aria-label="Accessibility"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="3.6" r="2.4"/><path d="M3.300 7.200 9 8.800v4.600L7 21.500l2.200.6L12 15.500l2.800 6.600 2.200-.6-2-8.100V8.800l5.700-1.600-.6-2.100L12 7 3.900 5.100z"/></svg><span>Accessibility</span></button>
+</header>
+<div id="panel" popover role="dialog" aria-labelledby="panelt">
+  <button class="shut" type="button" popovertarget="panel" popovertargetaction="hide" aria-label="Close">×</button>
+  <h2 id="panelt">Make this site easier to use</h2>
+  <h3 id="o1">Text size</h3>
+  <div class="opts" role="group" aria-labelledby="o1"><button type="button" data-set="text" data-v="">Normal</button><button type="button" data-set="text" data-v="l">Large</button><button type="button" data-set="text" data-v="xl">Largest</button></div>
+  <h3 id="o2">Colours</h3>
+  <div class="opts" role="group" aria-labelledby="o2"><button type="button" data-set="contrast" data-v="">Normal</button><button type="button" data-set="contrast" data-v="1">Stronger contrast</button></div>
+  <h3 id="o3">Movement</h3>
+  <div class="opts" role="group" aria-labelledby="o3"><button type="button" data-set="still" data-v="">On</button><button type="button" data-set="still" data-v="1">Off</button></div>
+  <p>Would you rather read than use the 3D city? <a href="#citytext" id="tolist">Read the city as a list</a>.</p>
+  <p>If anything on this site is hard for you to use, please <a href="mailto:archmagedsami@gmail.com?subject=Accessibility">tell me by email</a>.</p>
+</div>
+
+<main id="top">
+<section id="hero" aria-label="A career as a city">
+  <div id="title">
+    <h1>An architect’s career, built as a city</h1>
+    <p>I’m Maged Zagow, an architect, educator and urban researcher. Each landmark tells one part of my story. Choose one, filter the city, or drag the years.</p>
+    <div id="kinds" class="scroll" role="group" aria-label="Filter the city"></div>
+  </div>
+  <div id="stage">
+    <canvas id="city" role="img" aria-label="Model city with sixty-three landmarks: projects, competitions, collaborations, licences, activities, teaching and research"></canvas>
+    <div id="tags"></div>
+    <div id="zoom" hidden><button id="zin" type="button" aria-label="Zoom in">+</button><button id="zout" type="button" aria-label="Zoom out">−</button></div>
+  </div>
+  <aside id="card" hidden aria-live="polite">
+    <button id="cardx" type="button" aria-label="Close">×</button>
+    <img id="cardimg" alt="">
+    <h2 id="cardt"></h2>
+    <p id="cardp"></p>
+    <p id="cardd"></p>
+    <a id="cardgo" href="#work"></a>
+    <div class="steps"><button id="cprev" type="button">Previous</button><button id="cnext" type="button">Next</button></div>
+  </aside>
+  <div id="years">
+    <output id="yearout" for="year">2027</output>
+    <p id="role">Visiting fellow at the Yale School of Architecture</p>
+    <input id="year" type="range" min="2004" max="2027" step="any" value="2027" aria-label="Year">
+    <button id="play" type="button">Build it again</button>
+  </div>
+</section>
+
+<section id="citytext" class="band" aria-label="The city as a list">
+  <details class="fold"><summary><h2>Read the city as a list</h2></summary><div id="citylist"></div></details>
+</section>
+
+<section id="about" class="band">
+  <img src="img/portrait.jpg" width="510" height="510" alt="Maged Zagow seated beside a fireplace">
+  <div>
+    <blockquote>I think beyond the building, beyond the site, beyond the grid, to design for people and society.</blockquote>
+    <p>I trained in Egypt and the United States. I hold a Ph.D. in Architecture from the Illinois Institute of Technology and an MBA from the University of Illinois at Urbana-Champaign. I am one of the few Egyptian architects licensed to practise in the United States, and I am a member of the AIA, NCARB certified and a LEED Accredited Professional.</p>
+    <p>For more than 20 years I have worked across practice, teaching and research, and each one sharpens the others. Before I draw a place, I observe, count and measure how people use it. Today I also bring AI and machine learning into the design studio, and into the planning of healthier cities with lower carbon emissions.</p>
+  </div>
+</section>
+
+<section id="work" class="band">
+  <div class="top">
+    <h2>Projects across Egypt, the Gulf and beyond</h2>
+    <p>My work ranges from hospitals, universities and airports to markets and whole districts. I designed many of these projects with the teams at Zuhair Fayez Partnership and UNIT arch group. Select an image to see it in full.</p>
+  </div>
+  <div id="filters" role="group" aria-label="Filter projects"></div>
+  <div id="grid"></div>
+  <button id="more" type="button"></button>
+  <div id="area">
+    <div>
+      <h3>Floor area by sector, drawn to scale</h3>
+      <p>This is design work from two roles: architect at Zuhair Fayez Partnership (2004 to 2008) and senior architect at UNIT arch group (2009 to 2014).</p>
+    </div>
+    <div id="plots"></div>
+  </div>
+</section>
+
+<section id="teaching" class="band">
+  <div class="top">
+    <h2>Five pillars of how I teach architecture</h2>
+    <div><p>I have taught architecture since 2005, at Tanta University, the Illinois Institute of Technology, the Arab Academy and Galala University. Those years shaped one belief: students learn architecture by experimenting, by working with people, and by practising every skill they will need.</p>
+    <p>When I founded the Architectural Design and Digital Architecture programme at Galala University in 2020, I built it on five pillars.</p></div>
+  </div>
+  <p id="lintel">Learning by making, with people, for real places</p>
+  <ol id="pillars" class="scroll" tabindex="0" aria-label="The five pillars">
+    <li><div><small>Pillar 1 of 5</small><h3>Experimental architecture</h3><p>Experimental architecture questions conventional practice and looks for original ways to think and design. Students learn through making: they explore form, material, site and environment, test their ideas, and imagine new ways for us to live together.</p></div><svg viewBox="0 0 400 300" aria-hidden="true"><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 142L200 22"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 142L303.9 202"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 142L96.1 202"/><path fill="#fff" d="M269.3 126L303.9 106L200 46L165.4 66Z"/><path fill="#c93a22" d="M269.3 222L165.4 162L165.4 66L269.3 126Z"/><path fill="#4a0d05" d="M269.3 222L303.9 202L303.9 106L269.3 126Z"/><path fill="#fff" d="M234.6 178L269.3 158L165.4 98L130.7 118Z"/><path fill="#c93a22" d="M234.6 242L130.7 182L130.7 118L234.6 178Z"/><path fill="#4a0d05" d="M234.6 242L269.3 222L269.3 158L234.6 178Z"/><path fill="#fff" d="M200 230L234.6 210L130.7 150L96.1 170Z"/><path fill="#c93a22" d="M200 262L96.1 202L96.1 170L200 230Z"/><path fill="#4a0d05" d="M200 262L234.6 242L234.6 210L200 230Z"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M303.9 202L303.9 82"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M96.1 202L96.1 82"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M303.9 82L200 22"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M96.1 82L200 22"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 262L303.9 202"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 262L96.1 202"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 262L200 142"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 142L303.9 82"/><path fill="none" stroke="#21100c" stroke-width="5" stroke-linecap="round" d="M200 142L96.1 82"/></svg></li>
+    <li><div><small>Pillar 2 of 5</small><h3>Advanced technology in architecture</h3><p>Each studio pairs a core theme with a set of core skills. Students use computation, electronics, robotics, digital fabrication and AI as design tools, and apply them to questions such as health, climate and culture.</p></div><svg viewBox="0 0 400 300" aria-hidden="true"><path fill="#21100c" d="M40 250h320v12h-320z"/><path fill="#21100c" d="M72 214h88v36h-88z"/><path fill="none" stroke="#c93a22" stroke-width="30" stroke-linecap="round" d="M116 208L146 112"/><path fill="none" stroke="#c93a22" stroke-width="24" stroke-linecap="round" d="M146 112L276 76"/><path fill="none" stroke="#21100c" stroke-width="16" stroke-linecap="round" d="M276 76L276 112"/><circle cx="116" cy="208" r="25" fill="#21100c"/><circle cx="116" cy="208" r="10" fill="#fff"/><circle cx="146" cy="112" r="23" fill="#21100c"/><circle cx="146" cy="112" r="9" fill="#fff"/><circle cx="276" cy="76" r="18" fill="#21100c"/><circle cx="276" cy="76" r="7" fill="#fff"/><path fill="none" stroke="#21100c" stroke-width="9" d="M250 142V116H302V142"/><path fill="#fff" d="M255 124h42v42h-42z"/><path fill="#4a0d05" d="M208 208h42v42h-42z"/><path fill="#fff" d="M255 208h42v42h-42z"/><path fill="#c93a22" d="M302 208h42v42h-42z"/><path fill="#c93a22" d="M208 161h42v42h-42z"/><path fill="#4a0d05" d="M302 161h42v42h-42z"/></svg></li>
+    <li><div><small>Pillar 3 of 5</small><h3>Participatory architecture and urbanism</h3><p>We work on real cases with local communities and international partners. Every year brings at least two international workshops, along with competitions and exhibitions. Students exchange ideas with others and test their own on the ground.</p></div><svg viewBox="0 0 400 300" aria-hidden="true"><g transform="rotate(0 200 150)"><path fill="#c93a22" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#21100c" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(45 200 150)"><path fill="#21100c" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#c93a22" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(90 200 150)"><path fill="#c93a22" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#21100c" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(135 200 150)"><path fill="#21100c" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#c93a22" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(180 200 150)"><path fill="#c93a22" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#21100c" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(225 200 150)"><path fill="#21100c" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#c93a22" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(270 200 150)"><path fill="#c93a22" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#21100c" stroke="#ffcf33" stroke-width="5"/></g><g transform="rotate(315 200 150)"><path fill="#21100c" d="M166 52a34 30 0 0 1 68 0z"/><circle cx="200" cy="48" r="16" fill="#c93a22" stroke="#ffcf33" stroke-width="5"/></g><path fill="#fff" d="M146 96h108v108h-108z"/><path fill="none" stroke="#21100c" stroke-width="7" d="M188 204H146V96H254V204H216M200 96V140M146 158H188M222 158H254"/></svg></li>
+    <li><div><small>Pillar 4 of 5</small><h3>Integration around the studio</h3><p>The architecture studio is the centre of every semester. The courses students take alongside it, and everything they studied before, all serve the studio project.</p></div><svg viewBox="0 0 400 300" aria-hidden="true"><path fill="#c93a22" d="M24 232.8L24.4 223.7L25.3 214.5L26.7 205.4L28.5 196.4L30.8 187.5L33.6 178.8L113 206.1L111.6 210.7L110.4 215.3L109.4 220L108.7 224.8L108.2 229.5L108 234.3Z"/><path fill="#21100c" d="M35.7 172.8L39.2 164.4L43.2 156.1L47.6 148L52.4 140.2L57.6 132.6L63.2 125.3L128.5 178.1L125.6 182L122.8 185.9L120.3 190L118 194.2L116 198.5L114.1 203Z"/><path fill="#c93a22" d="M67.2 120.5L73.4 113.7L80 107.3L86.9 101.2L94.1 95.5L101.5 90.1L109.3 85.2L152.6 157.2L148.5 159.7L144.6 162.5L140.9 165.5L137.3 168.7L133.8 172.1L130.6 175.6Z"/><path fill="#21100c" d="M114.8 82L122.9 77.8L131.3 74L139.8 70.6L148.5 67.7L157.4 65.2L166.3 63.3L182.4 145.7L177.7 146.7L173.1 148L168.5 149.5L164.1 151.3L159.7 153.3L155.4 155.5Z"/><path fill="#fff" d="M169.1 40.4L179.4 39.1L189.7 38.3L200 38L210.3 38.3L220.6 39.1L230.9 40.4L212.8 155L208.5 154.4L204.3 154.1L200 154L195.7 154.1L191.5 154.4L187.2 155Z"/><path fill="#21100c" d="M233.7 63.3L242.6 65.2L251.5 67.7L260.2 70.6L268.7 74L277.1 77.8L285.2 82L244.6 155.5L240.3 153.3L235.9 151.3L231.5 149.5L226.9 148L222.3 146.7L217.6 145.7Z"/><path fill="#c93a22" d="M290.7 85.2L298.5 90.1L305.9 95.5L313.1 101.2L320 107.3L326.6 113.7L332.8 120.5L269.4 175.6L266.2 172.1L262.7 168.7L259.1 165.5L255.4 162.5L251.5 159.7L247.4 157.2Z"/><path fill="#21100c" d="M336.8 125.3L342.4 132.6L347.6 140.2L352.4 148L356.8 156.1L360.8 164.4L364.3 172.8L285.9 203L284 198.5L282 194.2L279.7 190L277.2 185.9L274.4 182L271.5 178.1Z"/><path fill="#c93a22" d="M366.4 178.8L369.2 187.5L371.5 196.4L373.3 205.4L374.7 214.5L375.6 223.7L376 232.8L292 234.3L291.8 229.5L291.3 224.8L290.6 220L289.6 215.3L288.4 210.7L287 206.1Z"/><path fill="#21100c" d="M18 242h96v22h-96z"/><path fill="#21100c" d="M286 242h96v22h-96z"/></svg></li>
+    <li><div><small>Pillar 5 of 5</small><h3>Skills for practice</h3><p>Teaching architecture means teaching the skills an architect must know, understand and practise. Faculty members lead the lectures and tutorials, and research assistants help students build each skill alongside them.</p></div><svg viewBox="0 0 400 300" aria-hidden="true"><path fill="#c93a22" fill-rule="evenodd" d="M62 262V72L252 262ZM98 226H165L98 159Z"/><g transform="translate(-36 6) rotate(30 232 150)"><path fill="#fff" d="M217 38h30v20h-30z"/><path fill="#21100c" d="M217 62h30v140h-30z"/><path fill="#fff" d="M217 206h30l-15 36z"/><path fill="#21100c" d="M225.500 226h13l-6.500 16z"/></g><path fill="none" stroke="#4a0d05" stroke-width="13" stroke-linecap="round" d="M310 78L274 250M310 78L350 250"/><path fill="none" stroke="#4a0d05" stroke-width="9" d="M289 178Q312 192 333 178"/><path fill="#4a0d05" d="M304 34h12v26h-12z"/><circle cx="310" cy="76" r="20" fill="#4a0d05"/><circle cx="310" cy="76" r="7" fill="#fff"/></svg></li>
+  </ol>
+  <div id="pnav" role="group" aria-label="Choose a pillar"><button type="button" aria-label="Previous pillar">←</button><span><button type="button" aria-label="Experimental architecture"><i></i></button><button type="button" aria-label="Advanced technology in architecture"><i></i></button><button type="button" aria-label="Participatory architecture and urbanism"><i></i></button><button type="button" aria-label="Integration around the studio"><i></i></button><button type="button" aria-label="Skills for practice"><i></i></button></span><button type="button" aria-label="Next pillar">→</button></div>
+  <div class="split">
+    <div>
+      <h3>Four questions behind every project</h3>
+      <p>Before students draw a solution, I ask them to think and write about these.</p>
+      <dl><div><dt>Research</dt><dd>Why do we study a question before we design, and what would change if we did not?</dd></div><div><dt>Site</dt><dd>How do climate, land and landscape limit an idea, and what new ideas do they open up?</dd></div><div><dt>People</dt><dd>Who will use the project, how do they live, and how will the design make room for that?</dd></div><div><dt>Process</dt><dd>How does a concept become a developed design, and what part does conversation play in it?</dd></div></dl>
+    </div>
+    <div>
+      <h3>Themes paired with skills</h3>
+      <p>Each studio brings one theme together with a particular set of skills. Over the year, students explore a range of both. Some studios introduce new skills, and others apply what students already know.</p>
+      <div id="pair"><div><h4>Core themes</h4><ul><li>Sustainable infrastructure and systems</li><li>Health and wellbeing</li><li>Human interaction</li><li>Civic and community engagement</li><li>Technology and future worlds</li><li>History, identity and culture</li></ul></div><div><h4>Core skills</h4><ul><li>Design fundamentals</li><li>Electronics and computation fundamentals</li><li>Research and conceptualisation</li><li>Engineering and robotics</li><li>Computation and logic</li><li>Fabrication and visualisation</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="programme" class="band">
+  <div class="top">
+    <h2>A school of architecture, built from the ground up</h2>
+    <p>This is what the five pillars look like in practice at Galala University. I wrote the programme’s curriculum, then directed it and its activities for six years. Choose a part to explore it, then select a picture to read its story.</p>
+  </div>
+  <div id="section">
+    <svg viewBox="0 0 1200 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 96V62L200 14 400 62 600 14 800 62 1000 14 1200 62V96Z"/></svg>
+    <div id="ptabs" role="group" aria-label="Parts of the programme"></div>
+    <div id="floors"></div>
+  </div>
+  <dl class="facts">
+    <div><dt>Partners</dt><dd>University of Kassel, TU Dresden, BTU Cottbus-Senftenberg, Nottingham Trent University, Northumbria University, University of Liverpool, IIT Roorkee, ENAU Tunis, DAAD, British Council, UN SDSN and Bayt Yakan</dd></div>
+  </dl>
+</section>
+
+<section id="bazar">
+  <div class="photos">
+    <figure><img src="img/bazar-before.jpg" alt="Bazar Abbas before restoration: worn walls, empty window openings and a broken cornice above the arches"><figcaption>Before</figcaption></figure>
+    <figure><img src="img/bazar-after.jpg" alt="Bazar Abbas after restoration: repaired yellow façade, white arches, new shutters and balconies"><figcaption>After</figcaption></figure>
+    <img loading="lazy" src="img/bazar-team.jpg" alt="The Port Said Recovery Lab team and workshop participants">
+    <img loading="lazy" src="img/bazar-award.jpg" alt="The Big 5 Egypt Impact Award trophy">
+  </div>
+  <div class="band">
+    <h2>Bazar Abbas: a historic market reborn as a laboratory</h2>
+    <div class="cols">
+      <p>Bazar Abbas, a historic market in Port Said, became the home of the Port Said Recovery Lab. I led the project as principal investigator from 2022 to 2024, in partnership with BTU Cottbus-Senftenberg and with £150,000 from the British Council. Al-Yakaniya for Heritage and Arts, the Port Said Ala Adimo initiative and Port Said Governorate worked alongside us.</p>
+      <ol>
+        <li><b>Urban heritage narratives</b> March 2023, 25 participants</li>
+        <li><b>Urban recovery scenarios</b> September 2023, 26 participants</li>
+        <li><b>Integrated urban rehabilitation</b> September 2023, 25 participants</li>
+        <li><b>Restoration and conservation</b> November 2023, 25 participants</li>
+      </ol>
+      <div><p class="prize"><b>Big 5 Egypt Impact Awards 2025</b>Conservation and Heritage Initiative of the Year</p><button type="button" class="more" data-p="bz">Inside the Recovery Lab</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="band">
+  <div class="top">
+    <h2>What makes a neighbourhood work?</h2>
+    <p>I look for the answer in data. I have mapped mixed-use development across 32,000 U.S. ZIP codes. From Chicago to Alexandria, I have used machine learning to study what shapes carbon emissions, travel choices and healthy neighbourhoods.</p>
+  </div>
+  <div class="split pair">
+    <div>
+      <h3>Funded projects</h3>
+      <p class="note">Each figure is the total grant, shared with partner universities.</p>
+      <div id="grants"></div>
+    </div>
+    <div>
+      <h3>Publications</h3>
+      <p class="note">Underlined titles open the paper. <a href="https://scholar.google.com/citations?user=Q1iZqz8AAAAJ&amp;hl=en">See all on Google Scholar</a></p>
+      <ul id="pubs"></ul>
+      <button id="morepubs" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<section id="placemix" class="band">
+  <div class="top">
+    <h2>PlaceMix: an atlas of every U.S. ZIP code</h2>
+    <div><p>This open atlas grew out of my doctoral dissertation at IIT. It combines my research data with census, health, transport and map data to show which everyday places a neighbourhood lacks, and how well it works for the people who live there.</p>
+    <a class="go" href="https://claude.ai/artifact/6X37B4sMt7mHimH8wg5wQq" target="_blank" rel="noopener">Open the atlas</a></div>
+  </div>
+  <details class="fold">
+  <summary>Learn more about PlaceMix</summary>
+  <div id="pmk" class="scroll" role="group" aria-label="Choose what the map shows"></div>
+  <figure><img id="pmmap" src="img/atlas-all.webp" width="1600" height="990" loading="lazy" alt="Map of the United States made of small squares, brightest where everyday places are most concentrated"><figcaption id="pmcap" aria-live="polite"></figcaption></figure>
+  <div class="split">
+    <div>
+      <h3>Dense ZIP codes with a strong mix of jobs gained the most value</h3>
+      <p class="note">Average change in home value, 2010 to 2017, by type of place</p>
+      <div class="bars"><div class=hi><p><span>Hybrid metropolis<small>Dense, high job mix. 2,747 ZIP codes</small></span><b>+42%</b></p><i style="width:100%"></i></div><div><p><span>Social-condenser metropolis<small>Dense, low job mix. 52 ZIP codes</small></span><b>+29%</b></p><i style="width:69%"></i></div><div><p><span>Hybrid neighbourhood<small>Lower density, high job mix. 7,613 ZIP codes</small></span><b>+25%</b></p><i style="width:60%"></i></div><div><p><span>Social-condenser neighbourhood<small>Lower density, low job mix. 3,372 ZIP codes</small></span><b>+18%</b></p><i style="width:43%"></i></div></div>
+    </div>
+    <div>
+      <h3>The more walkable the place, the faster values rose</h3>
+      <p class="note">Average change in home value, 2010 to 2017, by walkability and mix score</p>
+      <div class="bars"><div class=hi><p><span>Score 75 to 100<small>5,278 ZIP codes</small></span><b>+34%</b></p><i style="width:81%"></i></div><div><p><span>Score 50 to 75<small>4,134 ZIP codes</small></span><b>+23%</b></p><i style="width:55%"></i></div><div><p><span>Score 25 to 50<small>3,157 ZIP codes</small></span><b>+21%</b></p><i style="width:50%"></i></div><div><p><span>Score 0 to 25<small>1,215 ZIP codes</small></span><b>+18%</b></p><i style="width:43%"></i></div></div>
+    </div>
+  </div>
+  <p class="note fine">These figures show an association, not a cause. The groups also differ in income, density and region.</p>
+  <div class="split">
+    <div>
+      <h3>Eight scores for each place</h3>
+      <p>Each score, from 0 to 100, shows how a ZIP code compares with the 28,122 in the research dataset.</p>
+      <ul class="eight"><li>Walkability and mix</li><li>Transportation</li><li>Housing affordability</li><li>Safety</li><li>Economic opportunity</li><li>Community and diversity</li><li>Low-carbon living</li><li>Health</li></ul>
+    </div>
+    <div>
+      <h3>Finding what a place is missing</h3>
+      <p>For each type of place, the atlas counts what is already there, then estimates how many the local population and its income can support. The gap between the two shows where a neighbourhood is short of shops, clinics or schools. You can add new locations to the map and watch the gap change.</p>
+    </div>
+  </div>
+  <p class="note fine">Research dataset: Maged Zagow, <i>Hybrid to Social Condenser: Competing Approaches to Mixed-Use Development</i>, Illinois Institute of Technology, 2016. Home values: Zillow. Places on the map: © OpenStreetMap contributors, November 2026. The atlas lists every source.</p>
+  </details>
+</section>
+
+<section id="career" class="band">
+  <h2>Practice, teaching and study, side by side</h2>
+  <div id="gantt"></div>
+  <div id="licences">
+    <h3>Licences and memberships</h3>
+    <ul><li><b>Licensed architect</b><span>in the United States, and AIA member</span><small>Since 2016</small></li><li><b>NCARB</b><span>certified by the national council of U.S. architectural boards</span><small>Since 2016</small></li><li><b>LEED AP</b><span>accredited by the U.S. Green Building Council</span><small>Since 2011</small></li><li><b>Healthcare design</b><span>consultant, Egyptian Syndicate of Engineers</span><small>Since 2021</small></li></ul>
+  </div>
+  <div id="training"><h3>Leadership training</h3><ul><li>EAUC Leadership Lab, University of Cambridge, 2024</li><li>USAID Egyptian Pioneers programme, American University in Cairo, 2025, with courses in climate change and management</li><li>BP Common Purpose Student Experiences scholarship, 2015</li></ul></div>
+</section>
+
+<section id="recognition" class="band">
+  <h2>Awards, competitions and public engagement</h2>
+  <div class="split">
+    <ol id="awards"></ol>
+    <div>
+      <div class="folds">
+      <details class="fold"><summary><h3>Talks</h3></summary><ul id="talks"></ul></details>
+      <details class="fold"><summary><h3>Symposia</h3></summary><ul id="symp"></ul></details>
+      <details class="fold"><summary><h3>Writing for the press</h3></summary><p>I wrote for Al-Ahram newspaper in 2014, 2015 and 2019, and for Arab Construction and design magazines in 2007 and 2017.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="band">
+  <figure class="qr"><img src="img/contact-qr.svg" width="240" height="240" alt="QR code with Maged Zagow’s phone, email, website, WhatsApp and LinkedIn"><figcaption>Scan to save my contact</figcaption></figure>
+  <h2>Let’s build something together</h2>
+  <p>I welcome commissions, research partnerships, talks and teaching invitations.</p>
+  <div class="links">
+    <a href="mailto:archmagedsami@gmail.com">archmagedsami@gmail.com</a>
+    <a href="tel:+201158821486">+20 115 882 1486</a>
+    <a href="https://wa.me/201158821486">WhatsApp</a>
+    <a href="https://www.linkedin.com/in/maged-zagow/">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=Q1iZqz8AAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-1701-0411">ORCID</a>
+    <a href="https://www.scopus.com/authid/detail.uri?authorId=57218566677">Scopus</a>
+    <a href="https://gu-arch.com/">GU Architecture</a>
+  </div>
+  <small>© 2027 Maged Zagow. The landmarks in the city are abstract models. Those for IIT and Yale are inspired by the schools’ own buildings.</small>
+</footer>
+
+<dialog id="view" aria-labelledby="vt">
+  <div class="bar"><div><h2 id="vt"></h2><p id="vp"></p></div><button id="vx" type="button" aria-label="Close">×</button></div>
+  <div id="vs" tabindex="0" role="group" aria-label="Pictures"></div>
+  <p id="vc"></p>
+  <div id="vb"></div>
+  <div class="bar"><button id="vprev" type="button">Previous</button><span id="vn"></span><button id="vnext" type="button">Next</button></div>
+</dialog>
+
+<script src="site.js"></script>
+<script src="programme.js"></script>
+<script src="three.min.js"></script>
+<script src="city.js"></script>
+</body>
+</html>
