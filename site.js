@@ -12,6 +12,8 @@
     ['King Khalid University administration', 'Abha, Saudi Arabia', 'Offices', [25]],
     ['Commercial centre', 'Muscat, Oman', 'Commercial', [12], 1],
     ['Najran Airport', 'Najran, Saudi Arabia', 'Transport', [105]],
+    ['Oncology centre', 'Indianapolis, United States', 'Healthcare', ['onc1', 'onc2', 'onc3', 'onc4', 'onc5'], 0, 'Studio project, 2026', ['Main entrance', 'Bird’s-eye view', 'Entrance canopy', 'The centre at night', 'Nurse station and waiting area'],
+      '<p>I taught this studio at Galala University with Ball State University and CannonDesign’s healthcare team in Chicago. Over three months, our second-year students designed a cancer centre for a real site and brief in Indianapolis.</p><p>They studied oncology centres around the world, mapped the journeys of patients, families and staff, and used research evidence to design spaces that reduce stress and support healing. The pictures show proposals by different students.</p>'],
     ['King Faisal Teaching Hospital', 'Riyadh, Saudi Arabia', 'Healthcare', [67, 65]],
     ['Commercial centre', 'Jeddah, Saudi Arabia', 'Commercial', [5]],
     ['Tourist village', 'Marsa Matrouh, Egypt', 'Hospitality', [41], 0, 'Competition, second place'],
@@ -78,7 +80,7 @@
   $('#grid').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     const w = WORK[b.dataset.i];
-    openView(w[0], w[1] + (w[5] ? '. ' + w[5] : ''), w[3].map((n, i) => [`img/${n}.jpg`, `${w[0]}, ${w[1]}${w[6] ? ', ' + w[6][i].toLowerCase() : ''}`, w[6] ? w[6][i] : '']), '');
+    openView(w[0], w[1] + (w[5] ? '. ' + w[5] : ''), w[3].map((n, i) => [`img/${n}.jpg`, `${w[0]}, ${w[1]}${w[6] ? ', ' + w[6][i].toLowerCase() : ''}`, w[6] ? w[6][i] : '']), w[7] || '');
   });
   // shared by the projects and the programme: images are [file, alt, caption]
   self.openView = (title, line, images, body) => {
