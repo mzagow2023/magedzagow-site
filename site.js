@@ -16,6 +16,7 @@
     ['Commercial centre', 'Jeddah, Saudi Arabia', 'Commercial', [5]],
     ['Tourist village', 'Marsa Matrouh, Egypt', 'Hospitality', [41], 0, 'Competition, second place'],
     ['Water tower', 'Jeddah, Saudi Arabia', 'Civic', [111]],
+    ['Bazar Abbas', 'Port Said, Egypt', 'Urban', ['bazar-after', 'bazar-before'], 0, 'Port Said Recovery Lab, 2022 to 2024', ['After restoration', 'Before restoration']],
     ['Ramses urban development', 'Cairo, Egypt', 'Urban', [63, 61], 1, 'Competition, top ten'],
     ['Office building', 'Riyadh, Saudi Arabia', 'Offices', [23]],
     ['Sheikh Zayed Hospital', 'Islamabad, Pakistan', 'Healthcare', [70]],
@@ -77,7 +78,7 @@
   $('#grid').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     const w = WORK[b.dataset.i];
-    openView(w[0], w[1] + (w[5] ? '. ' + w[5] : ''), w[3].map(n => [`img/${n}.jpg`, `${w[0]}, ${w[1]}`, '']), '');
+    openView(w[0], w[1] + (w[5] ? '. ' + w[5] : ''), w[3].map((n, i) => [`img/${n}.jpg`, `${w[0]}, ${w[1]}${w[6] ? ', ' + w[6][i].toLowerCase() : ''}`, w[6] ? w[6][i] : '']), '');
   });
   // shared by the projects and the programme: images are [file, alt, caption]
   self.openView = (title, line, images, body) => {
