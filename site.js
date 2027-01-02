@@ -39,6 +39,8 @@
     ['Student dormitory', 'Tanta, Egypt', 'Hospitality', [35]],
     ['Business park', 'Khartoum, Sudan', 'Urban', ['khartoum1', 57, 'khartoum2', 'khartoum3', 'khartoum4'], 0, 'Team leader, UNIT arch group', ['The whole scheme from above', 'The entrance plaza and round pavilions', 'Office building', 'Building on a street corner', 'Another version of the scheme'],
       '<p>I was the team leader for this project at UNIT arch group. The plan sets towers, mid-rise buildings and round pavilions along a main avenue, with a landscaped park and a lake between them.</p>'],
+    ['Exhibition and conference centre', 'Sudan', 'Urban', ['nile1', 'nile2', 'nile3', 'nile4', 'nile5', 'nile6'], 0, 'Team leader, UNIT arch group', ['Massing model', 'Site plan, with the Nile at the top', 'The main promenade from above', 'Conference halls raised on columns', 'The plaza beneath the round buildings', 'Two sections through the site'],
+      '<p>This concept brings a hotel, an office tower, a commercial market, conference halls and an exhibition ground together on one site near the Nile.</p><p>The idea grows from Sudan’s landscape and its river. Round buildings sit among the trees, the conference halls stand over water, and the taller buildings look out to the Nile. A main promenade links the parts, and open spaces join indoors with outdoors, so every visit can feel different without relying on large air-conditioned halls.</p>'],
     ['Commercial centre', 'Cairo, Egypt', 'Commercial', [15]],
     ['Cancer centre', 'Jeddah, Saudi Arabia', 'Healthcare', [75]],
     ['Private school', 'Egypt', 'Education', [89]],
