@@ -54,6 +54,8 @@
     ['Office building', 'Riyadh, Saudi Arabia', 'Offices', [27]],
     ['Rehab compound', 'Riyadh, Saudi Arabia', 'Urban', [50]],
     ['Private school', 'Egypt', 'Education', [91]],
+    ['Apartment buildings', 'Design proposals, presented in Cairo', 'Hospitality', ['flats1', 'flats2', 'flats3', 'flats4', 'flats5', 'flats6'], 0, 'Team member, UNIT arch group', ['Homes of different sizes with their own green roofs', 'Roof gardens stepping around each group of homes', 'A simple form around a central atrium', 'Curtain walls with framed balconies', 'Modular homes in a shifting façade', 'Fully glazed homes around a large atrium'],
+      '<p>This study explored several designs for apartment buildings on two plots. Each one starts from the way people move through the building and lets those relations shape its form.</p><p>Green terraces and double-height living spaces bring the garden and daylight into the homes, while sun shading, natural ventilation and planting reduce heat and noise. The language is simple, with natural materials and large openings that change from one home to the next.</p>'],
     ['Palace', 'Jeddah, Saudi Arabia', 'Hospitality', [30]],
     ['Prefabricated house', 'Cairo, Egypt', 'Hospitality', [45], 0, 'Competition, second prize'],
     ['Commercial centre', 'Cairo, Egypt', 'Commercial', [20]]
